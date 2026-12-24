@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HIBI Members — 비공개 테스트 참여 안내</title>
+  <meta name="description" content="HIBI 앱(교대근무 달력 · NeatPen) 비공개 테스트에 30초 만에 참여하고 바로 설치해 보세요." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-soft: #eef2ff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #4f46e5;
+      --primary-dark: #4338ca;
+      --teal: #0f766e;
+      --success: #10b981;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--primary);
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .step-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+      transition: border-color 0.2s ease;
+    }
+    .step-card.done {
+      border-color: rgba(16, 185, 129, 0.55);
+    }
+    .step-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .step-check {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      background: #f1f5f9;
+      padding: 4px 9px;
+      border-radius: 999px;
+    }
+    .step-card.done .step-check {
+      background: rgba(16, 185, 129, 0.14);
+      color: #047857;
+    }
+    .step-title {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 800;
+    }
+    .step-desc {
+      margin: 0 0 14px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 12px;
+      border: none;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.08s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.985); }
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-teal {
+      background: var(--teal);
+      color: #ffffff;
+    }
+    .btn-outline {
+      background: #ffffff;
+      color: var(--text);
+      border: 1.5px solid var(--border);
+    }
+    .app-box {
+      padding: 14px;
+      border-radius: 14px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      margin-bottom: 10px;
+    }
+    .app-box:last-child { margin-bottom: 0; }
+    .app-name {
+      font-size: 15.5px;
+      font-weight: 800;
+      margin: 0 0 3px;
+    }
+    .app-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btn-sm {
+      padding: 11px 10px;
+      font-size: 13.5px;
+      border-radius: 10px;
+    }
+    .tip-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      color: #1e3a8a;
+      border-radius: 14px;
+      padding: 13px 15px;
+      font-size: 13px;
+      line-height: 1.55;
+      margin-top: 6px;
+    }
+    .tip-box strong { font-weight: 800; }
+    footer {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="brand-pill">✨ HIBI Members 비공개 테스트</div>
+      <h1>30초 만에 테스트 참여하기</h1>
+      <p>이메일을 따로 보내실 필요 없이, 아래 버튼만 순서대로 누르면 바로 설치됩니다.</p>
+    </header>
+
+    <!-- STEP 1 -->
+    <section class="step-card" id="card-step1">
+      <div class="step-head">
+        <span class="step-num">STEP 1 · 자동 테스터 등록</span>
+        <span class="step-check" id="status-step1">진행 전</span>
+      </div>
+      <h2 class="step-title">HIBI Members 그룹 가입</h2>
+      <p class="step-desc">
+        아래 버튼을 누르고 <strong>[그룹 가입]</strong>만 1번 클릭하면 테스터로 자동 등록됩니다.<br />
+        *(Play 스토어에 로그인된 Google 계정으로 가입해 주세요)*
+      </p>
+      <a
+        class="btn btn-primary"
+        href="https://groups.google.com/g/neatpen-testers"
+        target="_blank"
+        rel="noopener noreferrer"
+        onclick="markDone(1)"
+      >
+        ① HIBI Members 그룹 가입하기 →
+      </a>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="step-card" id="card-step2">
+      <div class="step-head">
+        <span class="step-num">STEP 2 · 참여 수락 &amp; 설치</span>
+        <span class="step-check" id="status-step2">STEP 1 후 진행</span>
+      </div>
+      <h2 class="step-title">테스트할 앱 선택 및 설치</h2>
+      <p class="step-desc">
+        그룹 가입이 끝나면 아래에서 <strong>[테스터 수락]</strong>을 누른 뒤 <strong>[Play 스토어 설치]</strong>를 눌러주세요.
+      </p>
+
+      <div class="app-box">
+        <div class="app-name">📅 교대근무 달력 (HIBI)</div>
+        <div class="app-sub">교대근무 패턴 · 홈 위젯 · 자동 출퇴근 기록</div>
+        <div class="btn-row">
+          <a
+            class="btn btn-outline btn-sm"
+            href="https://play.google.com/apps/testing/com.hibi.shiftcalendar"
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick="markDone(2)"
+          >
+            ① 테스터 수락
+          </a>
+          <a
+            class="btn btn-teal btn-sm"
+            href="https://play.google.com/store/apps/details?id=com.hibi.shiftcalendar"
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick="markDone(2)"
+          >
+            ② Play 스토어 설치
+          </a>
+        </div>
+      </div>
+
+      <div class="app-box">
+        <div class="app-name">✍️ NeatPen (또박또박 손글씨)</div>
+        <div class="app-sub">태블릿 한글 정자 손글씨 따라쓰기</div>
+        <div class="btn-row">
+          <a
+            class="btn btn-outline btn-sm"
+            href="https://play.google.com/apps/testing/com.neatpen.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick="markDone(2)"
+          >
+            ① 테스터 수락
+          </a>
+          <a
+            class="btn btn-teal btn-sm"
+            href="https://play.google.com/store/apps/details?id=com.neatpen.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick="markDone(2)"
+          >
+            ② Play 스토어 설치
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="tip-box">
+      <strong>💡 꼭 확인해 주세요!</strong><br />
+      • 설치 후 <strong>14일간 삭제하지 않고 유지</strong>해 주시면 정식 출시에 큰 도움이 됩니다.<br />
+      • 만약 Play 스토어에서 <em>"항목을 찾을 수 없음"</em>이 뜨면, <strong>STEP 1의 그룹 가입</strong>을 Play 스토어와 같은 Google 계정으로 했는지 확인해 주세요.
+    </div>
+
+    <footer>
+      HIBI Members · 문의: onurrode@gmail.com
+    </footer>
+  </main>
+
+  <script>
+    function markDone(step) {
+      const card = document.getElementById('card-step' + step);
+      const badge = document.getElementById('status-step' + step);
+      if (card) card.classList.add('done');
+      if (badge) badge.textContent = '✓ 클릭 완료';
+    }
+  </script>
+</body>
+</html>
